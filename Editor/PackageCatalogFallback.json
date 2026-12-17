@@ -163,13 +163,13 @@
     },
     {
       "id": "com.deucarian.logging",
-      "displayName": "Deucarian Logging",
+      "displayName": "KernKit Logging",
       "kind": "Library",
       "groupId": "infrastructure",
       "category": "Core",
       "type": "Core",
       "ecosystemGroup": "Infrastructure",
-      "description": "Small dependency-light logging wrapper for Deucarian Unity packages.",
+      "description": "Small dependency-light logging wrapper for KernKits.",
       "stableUrl": "https://github.com/Deucarian/Logging.git#main",
       "developmentUrl": "https://github.com/Deucarian/Logging.git#develop",
       "dependencies": [
