@@ -138,7 +138,7 @@ namespace Deucarian.Bootstrap.Editor
                 case BootstrapSetupPhase.Verifying:
                     return "Bootstrap is preparing the requirements, then Package Installer, in a durable order.";
                 case BootstrapSetupPhase.Healthy:
-                    return "Setup is complete. Continue all Deucarian package work in Package Installer.";
+                    return "Setup is complete. Continue in Package Installer.";
                 case BootstrapSetupPhase.ReviewRequired:
                     return "The installed source is present, but its selected-branch revision cannot be verified.";
                 case BootstrapSetupPhase.Failed:
@@ -377,7 +377,7 @@ namespace Deucarian.Bootstrap.Editor
                     DeucarianBootstrapPackageConstants.EditorPackageId,
                     StringComparison.OrdinalIgnoreCase))
             {
-                return "Install the Deucarian Editor.";
+                return "Install KernKit Editor.";
             }
 
             if (string.Equals(

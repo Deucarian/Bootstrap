@@ -150,7 +150,7 @@ namespace Deucarian.Bootstrap.Editor.Tests
             AssertNotDisplayed(Required(root, "bootstrap-completion-receipt", layoutCase),
                 layoutCase);
             AssertFlowGeometry(root, viewport, flow, false, layoutCase);
-            AssertActionGeometry(root, actionBar, "Set up Deucarian", layoutCase);
+            AssertActionGeometry(root, actionBar, "Set up packages", layoutCase);
             AssertOrderedSections(new[] { hero, flow }, layoutCase);
             AssertInitialContentVisibility(viewport, new[] { hero, flow, actionBar }, layoutCase);
         }

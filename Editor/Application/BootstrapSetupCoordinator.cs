@@ -71,7 +71,7 @@ namespace Deucarian.Bootstrap.Editor
                 ? _operation.Verifying
                     ? "Verifying setup after reload..."
                     : "Resuming setup from saved progress..."
-                : "Checking the Deucarian setup...");
+                : "Checking package setup...");
         }
 
         public bool SelectChannel(BootstrapChannel channel)

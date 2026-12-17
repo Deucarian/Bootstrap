@@ -629,7 +629,7 @@ namespace Deucarian.Bootstrap.Editor.Tests
                 Assert.That(CountNamedElements(rendered.Root,
                     "bootstrap-primary-action"), Is.EqualTo(1));
                 Assert.That(PrimaryLabel(rendered.Root),
-                    Is.EqualTo("Set up Deucarian"));
+                    Is.EqualTo("Set up packages"));
             });
         }
 
