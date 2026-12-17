@@ -1,13 +1,12 @@
-# Deucarian Bootstrap
+# KernKit Bootstrap
 
 `com.deucarian.bootstrap` is the official clean-project setup and repair route
-for the Deucarian Package Installer ecosystem under the current Git-only
-distribution model.
+for KernKits under the current Git-only distribution model.
 
-Bootstrap is editor-only, self-contained, and has zero Deucarian package
+Bootstrap is editor-only, self-contained, and has zero KernKit package
 dependencies. It exists because a clean direct Git installation of
-`com.deucarian.package-installer` cannot resolve its Git-distributed Deucarian
-Editor and Logging dependencies transitively.
+`com.deucarian.package-installer` cannot resolve its Git-distributed
+KernKit Editor and KernKit Logging dependencies transitively.
 
 Current package version: `1.2.19`.
 
@@ -27,7 +26,7 @@ installation, updates, removal, and ecosystem visualization happen in
 `com.deucarian.package-installer`.
 
 Bootstrap does not depend on or copy the general-purpose Editor shell, Logging,
-Common, Diagnostics, Package Installer, or another Deucarian graph package.
+Common, Diagnostics, Package Installer, or another package in the dependency graph.
 
 ## Install Bootstrap
 
@@ -73,8 +72,8 @@ Bootstrap performs the reviewed setup closure in this order:
    fallback;
 3. inspect installed packages and `Packages/packages-lock.json`;
 4. persist one authoritative plan with exact Git references;
-5. install Deucarian Editor;
-6. install Deucarian Logging;
+5. install KernKit Editor;
+6. install KernKit Logging;
 7. install or migrate Package Installer last;
 8. re-list packages after every operation or reload;
 9. verify Package Installer source, selected branch, and lock revision;
@@ -108,7 +107,7 @@ https://raw.githubusercontent.com/Deucarian/Package-Registry/develop/packages.js
 Bootstrap validates the dependency graph and requires the exact setup closure:
 
 ```text
-Deucarian Editor -> Deucarian Logging -> Deucarian Package Installer
+KernKit Editor -> KernKit Logging -> KernKit Package Installer
 ```
 
 Every selected setup reference must also target the selected `#main` or
@@ -178,7 +177,7 @@ Unrelated manifest and scoped-registry configuration remains untouched.
 ## User interface
 
 Bootstrap uses a self-contained UI Toolkit surface with package-local resources.
-It follows the current Deucarian spacing, surface, border, semantic-status, and
+It follows the current KernKits spacing, surface, border, semantic-status, and
 button hierarchy without importing the shared Editor framework.
 
 - Narrow: below 900 px
@@ -273,7 +272,7 @@ git diff --check
 ```
 
 Canonical architecture and capability ownership are maintained in the
-[Deucarian Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+[KernKits Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 
 ## License
 
@@ -285,3 +284,7 @@ the vendored icon assets.
 The package catalog includes the direct editor and runtime dependencies needed by the definition-authoring workflow. Use a coherent set of package development versions when trying the new samples.
 
 See the [shared authoring walkthrough](https://github.com/Deucarian/Editor/blob/develop/Documentation~/DefinitionAuthoring.md). Runtime packages expose their **Definition Workflow** sample through Package Manager.
+
+## Trademarks
+
+Kernwerken, KernKits, KernKit and the Inlay mark identify the studio and its products. The software license grants no trademark rights.

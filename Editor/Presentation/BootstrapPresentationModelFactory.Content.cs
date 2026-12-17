@@ -114,7 +114,7 @@ namespace Deucarian.Bootstrap.Editor
         {
             if (action == BootstrapSetupAction.OpenPackageInstaller)
             {
-                return "Open Tools > Deucarian > Tools and Quality > Package Installer.";
+                return "Open " + DeucarianBootstrapPackageConstants.PackageInstallerMenuPath.Replace("/", " > ");
             }
 
             return action == BootstrapSetupAction.Refresh

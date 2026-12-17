@@ -19,7 +19,7 @@ namespace Deucarian.Bootstrap.Editor
         {
             return channel == BootstrapChannel.Development
                 ? "For testing current package work. Installs from Git #develop."
-                : "Recommended. Installs Deucarian packages from Git #main.";
+                : "Recommended. Installs KernKits from Git #main.";
         }
 
         public static string GetGitBranch(BootstrapChannel channel)
