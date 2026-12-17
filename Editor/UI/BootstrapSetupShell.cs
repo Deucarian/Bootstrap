@@ -25,14 +25,14 @@ namespace Deucarian.Bootstrap.Editor
             canvas.Add(new BootstrapSetupBackdrop());
             var header = Element("bootstrap-workspace-header"); canvas.Add(header);
             header.Add(new BootstrapBrandMark());
-            header.Add(Text("Deucarian", "bootstrap-brand-name"));
+            header.Add(Text("KernKits", "bootstrap-brand-name"));
             header.Add(Text(Application.productName, "bootstrap-project-name"));
             var main = Element("bootstrap-workspace-main"); canvas.Add(main);
             var rail = Element("bootstrap-workspace-rail"); main.Add(rail);
             setup = Button(string.Empty, () => navigate(false), "bootstrap-nav-item"); setup.Add(Icon("cog")); setup.Add(Text("Setup", "bootstrap-nav-label")); rail.Add(setup);
             repair = Button(string.Empty, () => navigate(true), "bootstrap-nav-item"); repair.Add(Icon("wrench")); repair.Add(Text("Repair", "bootstrap-nav-label")); rail.Add(repair);
             Body = Element("bootstrap-workspace-body"); main.Add(Body);
-            Title = Text("Set up Deucarian", "bootstrap-page-title"); Body.Add(Title);
+            Title = Text("Set up packages", "bootstrap-page-title"); Body.Add(Title);
             Subtitle = Text("Get the tools for your project.", "bootstrap-page-subtitle"); Body.Add(Subtitle);
             var footer = Element("bootstrap-scale-footer"); root.Add(footer);
             footer.Add(Text("UI scale", "bootstrap-scale-label"));
@@ -50,7 +50,7 @@ namespace Deucarian.Bootstrap.Editor
         {
             setup.EnableInClassList("bootstrap-nav-selected", !isRepair);
             repair.EnableInClassList("bootstrap-nav-selected", isRepair);
-            Title.text = isRepair ? "Repair setup" : "Set up Deucarian";
+            Title.text = isRepair ? "Repair setup" : "Set up packages";
             Subtitle.text = isRepair ? "Restore the tools your project needs." : "Get the tools for your project.";
         }
 

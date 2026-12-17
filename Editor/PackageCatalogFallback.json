@@ -150,13 +150,13 @@
   "packages": [
     {
       "id": "com.deucarian.editor",
-      "displayName": "Deucarian Editor",
+      "displayName": "KernKit Editor",
       "kind": "Library",
       "groupId": "infrastructure",
       "category": "Editor",
       "type": "Core",
       "ecosystemGroup": "Infrastructure",
-      "description": "Shared editor tooling and branded editor UI helpers for Deucarian Unity packages.",
+      "description": "Shared editor tooling and branded editor UI helpers for KernKits.",
       "stableUrl": "https://github.com/Deucarian/Editor.git#main",
       "developmentUrl": "https://github.com/Deucarian/Editor.git#develop",
       "dependencies": []
@@ -178,13 +178,13 @@
     },
     {
       "id": "com.deucarian.package-installer",
-      "displayName": "Deucarian Package Installer",
+      "displayName": "KernKit Package Installer",
       "kind": "Tool",
       "groupId": "tools-quality",
       "category": "Tools",
       "type": "Tool",
       "ecosystemGroup": "Tools & Quality",
-      "description": "Editor installer window for installing and composing Deucarian Unity UPM packages.",
+      "description": "Editor installer window for installing and composing KernKits in Unity.",
       "stableUrl": "https://github.com/Deucarian/Package-Installer.git#main",
       "developmentUrl": "https://github.com/Deucarian/Package-Installer.git#develop",
       "dependencies": [
@@ -261,13 +261,13 @@
     },
     {
       "id": "com.deucarian.common",
-      "displayName": "Deucarian Common",
+      "displayName": "KernKit Common",
       "kind": "Library",
       "groupId": "infrastructure",
       "category": "Core",
       "type": "Core",
       "ecosystemGroup": "Infrastructure",
-      "description": "Tiny dependency-free runtime primitives shared across Deucarian packages.",
+      "description": "Shared easing curves and safe Unity object cleanup for KernKits. No package dependencies.",
       "stableUrl": "https://github.com/Deucarian/Common.git#main",
       "developmentUrl": "https://github.com/Deucarian/Common.git#develop",
       "dependencies": []

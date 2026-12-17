@@ -56,7 +56,7 @@ namespace Deucarian.Bootstrap.Editor.Tests
             AssertAll(() =>
             {
                 Assert.That(package.name, Is.EqualTo("com.deucarian.bootstrap"));
-                Assert.That(package.displayName, Is.EqualTo("Deucarian Bootstrap"));
+                Assert.That(package.displayName, Is.EqualTo("KernKit Bootstrap"));
                 Assert.That(package.version, Is.EqualTo(DeucarianBootstrapPackageConstants.Version));
                 Assert.That(package.unity, Is.EqualTo("2021.3"));
                 Assert.That(ExtractObjectBody(packageJson, "dependencies"), Is.Empty,
@@ -95,7 +95,7 @@ namespace Deucarian.Bootstrap.Editor.Tests
                 Assert.That(DeucarianBootstrapPackageConstants.PackageName,
                     Is.EqualTo("com.deucarian.bootstrap"));
                 Assert.That(DeucarianBootstrapPackageConstants.DisplayName,
-                    Is.EqualTo("Deucarian Bootstrap"));
+                    Is.EqualTo("KernKit Bootstrap"));
                 Assert.That(DeucarianBootstrapPackageConstants.Version,
                     Is.EqualTo(package.version));
             });
