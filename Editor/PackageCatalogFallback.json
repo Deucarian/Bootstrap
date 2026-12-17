@@ -194,13 +194,13 @@
     },
     {
       "id": "com.deucarian.diagnostics",
-      "displayName": "Deucarian Diagnostics",
+      "displayName": "KernKit Diagnostics",
       "kind": "Tool",
       "groupId": "tools-quality",
       "category": "Tools",
       "type": "Tool",
       "ecosystemGroup": "Tools & Quality",
-      "description": "Local diagnostics snapshots, providers, JSON export, and developer-facing runtime/editor views for Deucarian Unity projects.",
+      "description": "Local diagnostics snapshots, providers, JSON export, and developer-facing runtime/editor views for Unity projects using KernKits.",
       "stableUrl": "https://github.com/Deucarian/Diagnostics.git#main",
       "developmentUrl": "https://github.com/Deucarian/Diagnostics.git#develop",
       "dependencies": [
@@ -210,7 +210,7 @@
     },
     {
       "id": "com.deucarian.activity-visualization",
-      "displayName": "Deucarian Activity Visualization",
+      "displayName": "KernKit Activity Visualization",
       "kind": "Library",
       "groupId": "world-xr-interaction",
       "category": "World",
@@ -226,7 +226,7 @@
     },
     {
       "id": "com.deucarian.command-routing",
-      "displayName": "Deucarian Command Routing",
+      "displayName": "KernKit Command Routing",
       "kind": "Library",
       "groupId": "infrastructure",
       "category": "Core",
@@ -243,13 +243,13 @@
     },
     {
       "id": "com.deucarian.command-routing.webgl-integration",
-      "displayName": "Deucarian Command Routing WebGL Integration",
+      "displayName": "KernKit Command Routing WebGL Integration",
       "kind": "Integration",
       "groupId": "infrastructure",
       "category": "Integration",
       "type": "Integration",
       "ecosystemGroup": "Integrations",
-      "description": "Secure direct-page and iframe browser transport, ready handshake, responses, events, and lifecycle adapters for Deucarian Command Routing.",
+      "description": "Secure direct-page and iframe browser transport, ready handshake, responses, events, and lifecycle adapters for KernKit Command Routing.",
       "stableUrl": "https://github.com/Deucarian/Command-Routing-WebGL-Integration.git#main",
       "developmentUrl": "https://github.com/Deucarian/Command-Routing-WebGL-Integration.git#develop",
       "dependencies": [
@@ -274,7 +274,7 @@
     },
     {
       "id": "com.deucarian.camera-navigation",
-      "displayName": "Deucarian Camera Navigation",
+      "displayName": "KernKit Camera Navigation",
       "kind": "Library",
       "groupId": "world-xr-interaction",
       "category": "World",
@@ -291,13 +291,13 @@
     },
     {
       "id": "com.deucarian.camera-navigation.input-system-integration",
-      "displayName": "Deucarian Camera Navigation Input System Integration",
+      "displayName": "KernKit Camera Navigation Input System Integration",
       "kind": "Integration",
       "groupId": "world-xr-interaction",
       "category": "Integration",
       "type": "Integration",
       "ecosystemGroup": "Integrations",
-      "description": "Ready-to-use Unity Input System adapters and rig for Deucarian Orbit and Fly camera navigation.",
+      "description": "Ready-to-use Unity Input System adapters and rig for the Orbit and Fly modes in KernKit Camera Navigation.",
       "stableUrl": "https://github.com/Deucarian/CameraNavigation-InputSystem-Integration.git#main",
       "developmentUrl": "https://github.com/Deucarian/CameraNavigation-InputSystem-Integration.git#develop",
       "dependencies": [
@@ -306,7 +306,7 @@
     },
     {
       "id": "com.deucarian.pointer-capture",
-      "displayName": "Deucarian Pointer Capture",
+      "displayName": "KernKit Pointer Capture",
       "kind": "Library",
       "groupId": "world-xr-interaction",
       "category": "Interaction",
@@ -323,7 +323,7 @@
     },
     {
       "id": "com.deucarian.media",
-      "displayName": "Deucarian Media",
+      "displayName": "KernKit Media",
       "kind": "Library",
       "groupId": "runtime-services",
       "category": "Core",
@@ -339,7 +339,7 @@
     },
     {
       "id": "com.deucarian.theming",
-      "displayName": "Deucarian Theming",
+      "displayName": "KernKit Theming",
       "kind": "Library",
       "groupId": "ui-presentation",
       "category": "UI",
@@ -356,7 +356,7 @@
     },
     {
       "id": "com.deucarian.tweens",
-      "displayName": "Deucarian Tweens",
+      "displayName": "KernKit Tweens",
       "kind": "Library",
       "groupId": "ui-presentation",
       "category": "UI",
@@ -373,13 +373,13 @@
     },
     {
       "id": "com.deucarian.ui",
-      "displayName": "Deucarian UI",
+      "displayName": "KernKit UI",
       "kind": "Library",
       "groupId": "ui-presentation",
       "category": "UI",
       "type": "Core",
       "ecosystemGroup": "Experience & Interaction",
-      "description": "Reusable Deucarian UI motion, glass, icon, control island, and UI Toolkit/uGUI presentation primitives.",
+      "description": "Reusable KernKit UI motion, glass, icon, control island, and UI Toolkit/uGUI presentation primitives.",
       "stableUrl": "https://github.com/Deucarian/UI.git#main",
       "developmentUrl": "https://github.com/Deucarian/UI.git#develop",
       "dependencies": [
@@ -390,7 +390,7 @@
     },
     {
       "id": "com.deucarian.viewer-navigation",
-      "displayName": "Deucarian Viewer Navigation Experience",
+      "displayName": "KernKit Viewer Navigation Experience",
       "kind": "Library",
       "groupId": "world-xr-interaction",
       "category": "World",
@@ -413,7 +413,7 @@
     },
     {
       "id": "com.deucarian.api",
-      "displayName": "Deucarian API",
+      "displayName": "KernKit API",
       "kind": "Library",
       "groupId": "runtime-services",
       "category": "Core",
@@ -431,7 +431,7 @@
     },
     {
       "id": "com.deucarian.session",
-      "displayName": "Deucarian Session",
+      "displayName": "KernKit Session",
       "kind": "Library",
       "groupId": "runtime-services",
       "category": "Core",
@@ -446,7 +446,7 @@
     },
     {
       "id": "com.deucarian.session.api-integration",
-      "displayName": "Deucarian Session API Integration",
+      "displayName": "KernKit Session API Integration",
       "kind": "Integration",
       "groupId": "runtime-services",
       "category": "Integration",
@@ -462,7 +462,7 @@
     },
     {
       "id": "com.deucarian.authentication",
-      "displayName": "Deucarian Authentication",
+      "displayName": "KernKit Authentication",
       "kind": "Library",
       "groupId": "runtime-services",
       "category": "Core",
@@ -480,7 +480,7 @@
     },
     {
       "id": "com.deucarian.build-pipeline",
-      "displayName": "Deucarian Build Pipeline",
+      "displayName": "KernKit Build Pipeline",
       "kind": "Tool",
       "groupId": "tools-quality",
       "category": "Tools",
@@ -496,7 +496,7 @@
     },
     {
       "id": "com.deucarian.object-loading",
-      "displayName": "Deucarian Object Loading",
+      "displayName": "KernKit Object Loading",
       "kind": "Library",
       "groupId": "runtime-services",
       "category": "Core",
@@ -513,7 +513,7 @@
     },
     {
       "id": "com.deucarian.object-loading.api-integration",
-      "displayName": "Deucarian Object Loading API Integration",
+      "displayName": "KernKit Object Loading API Integration",
       "kind": "Integration",
       "groupId": "runtime-services",
       "category": "Integration",
@@ -529,7 +529,7 @@
     },
     {
       "id": "com.deucarian.viewer-rendering",
-      "displayName": "Deucarian Viewer Rendering",
+      "displayName": "KernKit Viewer Rendering",
       "kind": "Library",
       "groupId": "world-xr-interaction",
       "category": "World",
@@ -547,7 +547,7 @@
     },
     {
       "id": "com.deucarian.viewer-shell",
-      "displayName": "Deucarian Viewer Shell",
+      "displayName": "KernKit Viewer Shell",
       "kind": "Library",
       "groupId": "ui-presentation",
       "category": "UI",
@@ -564,7 +564,7 @@
     },
     {
       "id": "com.deucarian.webgl-template",
-      "displayName": "Deucarian WebGL Template",
+      "displayName": "KernKit WebGL Template",
       "kind": "Tool",
       "groupId": "tools-quality",
       "category": "Tools",
@@ -579,13 +579,13 @@
     },
     {
       "id": "com.deucarian.web-viewer-suite",
-      "displayName": "Deucarian Web Viewer Suite",
+      "displayName": "KernKit Web Viewer Suite",
       "kind": "Suite",
       "groupId": "world-xr-interaction",
       "category": "Suites",
       "type": "Suite",
       "ecosystemGroup": "Suites",
-      "description": "Implementation-free bundle of the reusable Deucarian WebGL viewer stack, including the shared reference rendering, shell, and navigation composition.",
+      "description": "Implementation-free bundle of the reusable KernKits WebGL viewer stack, including the shared reference rendering, shell, and navigation composition.",
       "stableUrl": "https://github.com/Deucarian/Web-Viewer-Suite.git#main",
       "developmentUrl": "https://github.com/Deucarian/Web-Viewer-Suite.git#develop",
       "dependencies": [
@@ -612,7 +612,7 @@
     },
     {
       "id": "com.deucarian.template.viewer",
-      "displayName": "Deucarian Viewer Template",
+      "displayName": "KernKit Viewer Template",
       "kind": "Template",
       "groupId": "templates-viewers",
       "category": "Templates",
@@ -643,7 +643,7 @@
     },
     {
       "id": "com.deucarian.template.viewer.web",
-      "displayName": "Deucarian Web Viewer Adapter",
+      "displayName": "KernKit Web Viewer Adapter",
       "kind": "Template",
       "groupId": "templates-viewers",
       "category": "Templates",
