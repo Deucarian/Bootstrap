@@ -3,7 +3,7 @@ namespace Deucarian.Bootstrap.Editor
     public static class DeucarianBootstrapPackageConstants
     {
         public const string PackageName = "com.deucarian.bootstrap";
-        public const string DisplayName = "Deucarian Bootstrap";
+        public const string DisplayName = "KernKit Bootstrap";
         public const string Version = "1.2.19";
         public const string MenuPath = "Tools/Deucarian/Set Up or Repair...";
         public const string PackageInstallerMenuPath =
@@ -30,15 +30,15 @@ namespace Deucarian.Bootstrap.Editor
         public const string DocumentationUrl = "https://github.com/Deucarian/Bootstrap#readme";
 
         public const string EditorPackageId = "com.deucarian.editor";
-        public const string EditorPackageDisplayName = "Deucarian Editor";
+        public const string EditorPackageDisplayName = "KernKit Editor";
         public const string EditorPackageGitUrl = "https://github.com/Deucarian/Editor.git#main";
 
         public const string LoggingPackageId = "com.deucarian.logging";
-        public const string LoggingPackageDisplayName = "Deucarian Logging";
+        public const string LoggingPackageDisplayName = "KernKit Logging";
         public const string LoggingPackageGitUrl = "https://github.com/Deucarian/Logging.git#main";
 
         public const string PackageInstallerPackageId = "com.deucarian.package-installer";
-        public const string PackageInstallerPackageDisplayName = "Deucarian Package Installer";
+        public const string PackageInstallerPackageDisplayName = "KernKit Package Installer";
         public const string PackageInstallerStableGitUrl = "https://github.com/Deucarian/Package-Installer.git#main";
         public const string PackageInstallerDevelopmentGitUrl = "https://github.com/Deucarian/Package-Installer.git#develop";
         public const string PackageInstallerPackageGitUrl = PackageInstallerStableGitUrl;

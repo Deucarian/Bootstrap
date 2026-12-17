@@ -158,7 +158,7 @@ namespace Deucarian.Bootstrap.Editor
             SetSkin(EditorGUIUtility.isProSkin);
             RenderChannel(model);
             _summaryTitle.text = !_repairSelected && model.PrimaryAction == BootstrapSetupAction.Install ? "Package Installer" : BootstrapViewContentPolicy.GetHeroTitle(model);
-            _summaryMessage.text = !_repairSelected && model.PrimaryAction == BootstrapSetupAction.Install ? "Browse and manage Deucarian packages." : model.StateMessage;
+            _summaryMessage.text = !_repairSelected && model.PrimaryAction == BootstrapSetupAction.Install ? "Browse and manage packages." : model.StateMessage;
             bool repairReview = _repairSelected && model.Phase == BootstrapSetupPhase.Review && model.PrimaryAction == BootstrapSetupAction.Repair;
             _root.EnableInClassList("bootstrap-repair-review", repairReview);
             if (repairReview) _summaryTitle.text = "Setup needs attention";
@@ -273,7 +273,7 @@ namespace Deucarian.Bootstrap.Editor
             _primaryButton.SetEnabled(showAction);
             _primaryButton.tooltip = model.PrimaryActionTooltip;
             _primaryLabel.text = model.PrimaryAction == BootstrapSetupAction.Install
-                ? "Set up Deucarian" : model.PrimaryAction == BootstrapSetupAction.Repair ? "Repair setup" : model.PrimaryActionLabel;
+                ? "Set up packages" : model.PrimaryAction == BootstrapSetupAction.Repair ? "Repair setup" : model.PrimaryActionLabel;
             SetIconClass(
                 _primaryIcon,
                 BootstrapViewContentPolicy.GetActionIconClass(model.PrimaryAction));
